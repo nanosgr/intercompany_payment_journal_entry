@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_inherit_intercompany_payment" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.intercompany.payment</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <!-- Agregar la sección de Pagos Intercompañía después de la sección de Customer Payments -->
+            <xpath expr="//div[@id='account_payment']" position="after">
+                <h2>Pagos Intercompañía</h2>
+                <div class="row mt16 o_settings_container" id="intercompany_payment_settings">
+                    <div class="col-12 col-lg-6 o_setting_box">
+                        <div class="o_setting_left_pane">
+                            <field name="intercompany_payment_enabled"/>
+                        </div>
+                        <div class="o_setting_right_pane">
+                            <label for="intercompany_payment_enabled"/>
+                            <div class="text-muted">
+                                Genera automáticamente asientos contables cuando se realizan pagos
+                                entre empresas del grupo económico
+                            </div>
+                            <div class="content-group" 
+                                 invisible="not intercompany_payment_enabled">
+                                <div class="mt16">
+                                    <label for="intercompany_payment_journal_id" 
+                                           string="Diario de Pagos"
+                                           class="o_light_label"/>
+                                    <field name="intercompany_payment_journal_id"
+                                           class="oe_inline"
+                                           placeholder="Seleccione el diario..."
+                                           required="intercompany_payment_enabled"/>
+                                </div>
+                                <div class="mt8">
+                                    <label for="intercompany_payment_debit_account_id" 
+                                           string="Cuenta de Débito"
+                                           class="o_light_label"/>
+                                    <field name="intercompany_payment_debit_account_id"
+                                           class="oe_inline"
+                                           placeholder="Seleccione la cuenta de débito..."
+                                           required="intercompany_payment_enabled"/>
+                                </div>
+                                <div class="mt8">
+                                    <label for="intercompany_payment_credit_account_id" 
+                                           string="Cuenta de Crédito"
+                                           class="o_light_label"/>
+                                    <field name="intercompany_payment_credit_account_id"
+                                           class="oe_inline"
+                                           placeholder="Seleccione la cuenta de crédito..."
+                                           required="intercompany_payment_enabled"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

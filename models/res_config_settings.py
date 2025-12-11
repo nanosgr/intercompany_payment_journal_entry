@@ -19,7 +19,6 @@ class ResConfigSettings(models.TransientModel):
         string='Diario de Pagos Intercompañía',
         related='company_id.intercompany_payment_journal_id',
         readonly=False,
-        domain="[('company_id', '=', company_id), ('type', 'in', ['bank', 'cash'])]",
         help='Selecciona el diario que activará la creación automática de asientos. '
              'Solo se crearán asientos para pagos registrados en este diario.'
     )
@@ -30,7 +29,6 @@ class ResConfigSettings(models.TransientModel):
         string='Cuenta de Débito',
         related='company_id.intercompany_payment_debit_account_id',
         readonly=False,
-        domain="[('company_id', '=', company_id), ('deprecated', '=', False)]",
         help='Cuenta contable que se usará en la línea de débito del asiento automático.'
     )
 
@@ -40,7 +38,6 @@ class ResConfigSettings(models.TransientModel):
         string='Cuenta de Crédito',
         related='company_id.intercompany_payment_credit_account_id',
         readonly=False,
-        domain="[('company_id', '=', company_id), ('deprecated', '=', False)]",
         help='Cuenta contable que se usará en la línea de crédito del asiento automático.'
     )
 

@@ -35,8 +35,8 @@ Una vez configurado, el módulo detectará automáticamente cuando se realiza un
 a una empresa del grupo económico usando el diario configurado, y creará un asiento
 contable adicional con las cuentas especificadas.
     """,
-    'author': 'Tu Empresa',
-    'website': 'https://www.tuempresa.com',
+    'author': 'Vikingo Software SAS',
+    'website': 'https://gestion.vikingosoftware.com/',
     'license': 'LGPL-3',
     'depends': [
         'account',

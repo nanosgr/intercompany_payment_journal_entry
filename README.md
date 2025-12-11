@@ -119,6 +119,21 @@ Si aparece un error al confirmar el pago, verificar:
 - ✅ Las cuentas pertenecen a la empresa correcta
 - ✅ El usuario tiene permisos de contabilidad
 
+## Traducciones
+
+El módulo incluye traducciones completas para:
+
+- 🇦🇷 **Español de Argentina (es_AR)**: Con voseo argentino
+- 🇪🇸 **Español Genérico (es)**: Español internacional
+
+### Activar Traducciones
+
+1. Ir a **Configuración → Traducciones → Cargar un idioma**
+2. Seleccionar **Español (AR) / Spanish (AR)**
+3. Cambiar el idioma del usuario en **Configuración → Usuarios**
+
+Para más información sobre traducciones, ver [i18n/README.md](i18n/README.md)
+
 ## Soporte Técnico
 
 Para soporte o consultas sobre este módulo, contactar al equipo de desarrollo.
@@ -129,7 +144,7 @@ LGPL-3
 
 ## Autor
 
-Tu Empresa
+Vikingo Software SAS
 
 ## Versión
 
